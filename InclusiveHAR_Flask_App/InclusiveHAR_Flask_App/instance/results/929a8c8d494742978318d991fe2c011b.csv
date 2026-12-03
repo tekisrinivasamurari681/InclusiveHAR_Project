@@ -1,0 +1,2 @@
+window_number,UserID,start_row,end_row_exclusive,predicted_activity,confidence
+1,synthetic_test_user,0,30,Ramp descent,0.2762

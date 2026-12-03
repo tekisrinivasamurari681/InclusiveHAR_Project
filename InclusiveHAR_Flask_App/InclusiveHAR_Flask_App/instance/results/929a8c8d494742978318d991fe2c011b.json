@@ -1,0 +1,1 @@
+{"model_name": "Random Forest", "window_count": 1, "class_counts": {"Ramp descent": 1}, "evaluation": {"n": 1, "accuracy": 0.0, "precision_macro": 0.0, "recall_macro": 0.0, "f1_macro": 0.0}, "rows": [{"window_number": 1, "UserID": "synthetic_test_user", "start_row": 0, "end_row_exclusive": 30, "predicted_activity": "Ramp descent", "confidence": 0.2762}], "truncated": false}

@@ -1,0 +1,60 @@
+window_number,UserID,start_row,end_row_exclusive,predicted_activity,confidence
+1,synthetic_test_user,0,30,Ramp descent,0.2762
+2,synthetic_test_user,15,45,Ramp descent,0.2689
+3,synthetic_test_user,30,60,Ramp descent,0.2788
+4,synthetic_test_user,45,75,Ramp descent,0.269
+5,synthetic_test_user,60,90,Ramp descent,0.2742
+6,synthetic_test_user,75,105,Ramp descent,0.2676
+7,synthetic_test_user,90,120,Ramp descent,0.2881
+8,synthetic_test_user,105,135,Ramp descent,0.2706
+9,synthetic_test_user,120,150,Ramp descent,0.2685
+10,synthetic_test_user,135,165,Ramp descent,0.2861
+11,synthetic_test_user,150,180,Standing,0.2499
+12,synthetic_test_user,165,195,Standing,0.2354
+13,synthetic_test_user,180,210,Walking,0.2114
+14,synthetic_test_user,195,225,Standing,0.2272
+15,synthetic_test_user,210,240,Standing,0.2641
+16,synthetic_test_user,225,255,Standing,0.2434
+17,synthetic_test_user,240,270,Standing,0.2424
+18,synthetic_test_user,255,285,Ramp ascent,0.215
+19,synthetic_test_user,270,300,Standing,0.2548
+20,synthetic_test_user,285,315,Walking,0.3009
+21,synthetic_test_user,300,330,Walking,0.3142
+22,synthetic_test_user,315,345,Walking,0.3062
+23,synthetic_test_user,330,360,jogging,0.3011
+24,synthetic_test_user,345,375,jogging,0.3183
+25,synthetic_test_user,360,390,jogging,0.296
+26,synthetic_test_user,375,405,jogging,0.3049
+27,synthetic_test_user,390,420,Walking,0.3078
+28,synthetic_test_user,405,435,jogging,0.3188
+29,synthetic_test_user,420,450,jogging,0.3019
+30,synthetic_test_user,435,465,jogging,0.3172
+31,synthetic_test_user,450,480,Ramp descent,0.2216
+32,synthetic_test_user,465,495,Ramp ascent,0.2269
+33,synthetic_test_user,480,510,Ramp ascent,0.2335
+34,synthetic_test_user,495,525,Ramp ascent,0.2301
+35,synthetic_test_user,510,540,Ramp ascent,0.2236
+36,synthetic_test_user,525,555,Ramp ascent,0.2138
+37,synthetic_test_user,540,570,Ramp descent,0.2319
+38,synthetic_test_user,555,585,Ramp descent,0.228
+39,synthetic_test_user,570,600,Ramp ascent,0.2135
+40,synthetic_test_user,585,615,Ramp descent,0.2954
+41,synthetic_test_user,600,630,Ramp descent,0.2558
+42,synthetic_test_user,615,645,Ramp descent,0.269
+43,synthetic_test_user,630,660,jogging,0.2695
+44,synthetic_test_user,645,675,Walking,0.2698
+45,synthetic_test_user,660,690,Walking,0.3044
+46,synthetic_test_user,675,705,jogging,0.2888
+47,synthetic_test_user,690,720,Walking,0.2648
+48,synthetic_test_user,705,735,jogging,0.3063
+49,synthetic_test_user,720,750,Walking,0.2961
+50,synthetic_test_user,735,765,Ramp descent,0.2602
+51,synthetic_test_user,750,780,Ramp descent,0.2529
+52,synthetic_test_user,765,795,Walking,0.2566
+53,synthetic_test_user,780,810,Ramp descent,0.2616
+54,synthetic_test_user,795,825,Walking,0.2655
+55,synthetic_test_user,810,840,Ramp descent,0.2502
+56,synthetic_test_user,825,855,Ramp descent,0.2668
+57,synthetic_test_user,840,870,Walking,0.2844
+58,synthetic_test_user,855,885,Walking,0.2648
+59,synthetic_test_user,870,900,Ramp descent,0.2962
